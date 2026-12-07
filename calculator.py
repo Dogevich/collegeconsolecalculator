@@ -1,5 +1,24 @@
 VERSION = "0.1.1"
 
+
+def add(a, b):
+    return a + b
+
+
+def subtract(a, b):
+    return a - b
+
+
+def multiply(a, b):
+    return a * b
+
+
+def divide(a, b):
+    if b == 0:
+        raise ValueError("На ноль делить нельзя")
+    return a / b
+
+
 def main():
     operations = {
         "1": ("сложение", add),
@@ -34,6 +53,7 @@ def main():
             print(f"Результат ({name}): {operation(a, b)}")
         except ValueError as error:
             print(f"Ошибка: {error}")
+
 
 if __name__ == "__main__":
     main()
